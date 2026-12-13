@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try the gadgets - live demo</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 system-ui,sans-serif;max-width:64rem;margin:2rem auto;padding:0 1rem}nav{margin-bottom:1.5rem}h1,h2{line-height:1.25}.sample{background:#c60;color:#fff;padding:.6rem .8rem;border-radius:6px;font-weight:600}.bar{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.bar button{font:inherit;padding:.35rem .9rem;border-radius:999px;border:1px solid #8888;background:transparent;cursor:pointer}.bar button[aria-pressed="true"]{background:#0a6cff;border-color:#0a6cff;color:#fff}iframe{width:100%;height:720px;border:1px solid #8886;border-radius:8px;background:#fff}</style>
+</head>
+<body>
+<nav><a href="index.html">Home</a></nav>
+<h1>Try the gadgets</h1>
+<p class="sample">Sample data: this is the real gadget interface running on made-up Jira data in your browser. It is not your Jira site, it changes nothing, and it needs no account.</p>
+<div class="bar" role="group" aria-label="Choose a gadget">
+  <button type="button" data-app="sprint-scope" aria-pressed="true">Scope Creep &amp; Churn</button>
+  <button type="button" data-app="bug-quality" aria-pressed="false">Bug Aging &amp; Reopen Rate</button>
+  <button type="button" data-app="estimate-accuracy" aria-pressed="false">Estimate vs Actual</button>
+  <button type="button" id="settings" aria-pressed="false">Settings form</button>
+</div>
+<iframe id="frame" title="Gadget demo" src="demo/sprint-scope/index.html?config=%7B%22boardId%22%3A%227%22%2C%22boardName%22%3A%22Acme%20Scrum%22%7D"></iframe>
+<p><a id="full" href="demo/sprint-scope/index.html?config=%7B%22boardId%22%3A%227%22%2C%22boardName%22%3A%22Acme%20Scrum%22%7D">Open this demo full page</a>.</p>
+<script>
+let app = 'sprint-scope', edit = false;
+const frame = document.getElementById('frame');
+const full = document.getElementById('full');
+// Each app's sample configuration, so the demo opens with numbers, not a "configure me" prompt.
+const config = { 'sprint-scope': { boardId: '7', boardName: 'Acme Scrum' } };
+const render = () => {
+  const q = edit ? '?mode=edit' : config[app] ? `?config=${encodeURIComponent(JSON.stringify(config[app]))}` : '';
+  const src = `demo/${app}/index.html${q}`;
+  frame.src = src;
+  full.href = src;
+  for (const b of document.querySelectorAll('.bar button[data-app]')) b.setAttribute('aria-pressed', String(b.dataset.app === app));
+  document.getElementById('settings').setAttribute('aria-pressed', String(edit));
+};
+for (const b of document.querySelectorAll('.bar button[data-app]')) b.addEventListener('click', () => { app = b.dataset.app; render(); });
+document.getElementById('settings').addEventListener('click', () => { edit = !edit; render(); });
+</script>
+</body>
+</html>
