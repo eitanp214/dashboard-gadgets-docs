@@ -472,6 +472,106 @@
     return Number.isFinite(n) ? n : null;
   };
 
+  // ../../shared/strings.en.json
+  var strings_en_default = {
+    "kpi.tone.good": "marked as good",
+    "kpi.tone.bad": "marked as a concern",
+    "table.empty": "Nothing to show.",
+    "loading.jira": "Loading Jira data\u2026",
+    "form.missing": 'Choose a value for "{label}" first.',
+    "form.emptyChoice": "There is nothing to choose from.",
+    "ui.readFailed": "The app could not read Jira data.",
+    "ui.genericError": "Something went wrong.",
+    "ui.nothingMatches": "Nothing matches.",
+    "ui.searchFailed": "Search failed: {message}",
+    "ui.saving": "Saving...",
+    "ui.saveFailed": "Could not save: {message}",
+    "ui.unknownError": "unknown error",
+    "finder.placeholder": "Type to find one",
+    "finder.aria": "Find",
+    "input.notNumber": "{name} is missing or not a number.",
+    "input.empty": "{name} is empty.",
+    "input.tooLong": "{name} is longer than {max} characters.",
+    "input.unbalanced": "{name} has unbalanced parentheses.",
+    "rate.againMinutes": "Try again in about {minutes} minutes.",
+    "rate.againOneMinute": "Try again in about 1 minute.",
+    "rate.againTopOfHour": "Try again after the top of the hour (UTC).",
+    "rate.globalQuota": "This app has used up its hourly allowance of Jira calls, which every site that uses it shares.",
+    "rate.tenantQuota": "This site has used up the app's hourly allowance of Jira calls.",
+    "rate.limiting": "Jira is rate limiting this site right now. Try again in a minute.",
+    "error.refused": "Jira refused access. Check that you can see this board or project in Jira, then open the gadget menu and choose Configure to pick one you can see.",
+    "error.notFound": "Jira could not find what this gadget points to (a board, sprint or filter). It may have been deleted or you may lack permission. Open the gadget menu, choose Configure, and pick it again.",
+    "error.rejected": "Jira rejected the request: {message}",
+    "error.ownJql": "Jira rejected the {what}: {why} Open the gadget menu, choose Configure, and fix the JQL.",
+    "error.server": "Jira is having trouble right now (error {status}). Try again in a minute.",
+    "error.other": "Jira error {status}: {message}",
+    "error.unexpected": "The app hit an unexpected problem. Try again in a minute. If it keeps happening, write to support@cooloffapp.com.",
+    "board.noSprints": "This board has no sprints.",
+    "bugs.agesOldest": "The ages shown cover the oldest {count}, so the median and the age bands lean old.",
+    "bugs.openReadFailed": "Open bugs could not be read on their own ({message}), so the ages shown come from the newest bugs only.",
+    "bugs.escapeLowerBound": "The escape rate is a lower bound.",
+    "notice.bugs.none": 'No bug matched the filter that is still open or was resolved in the last {months}, so there is nothing to measure. Open the gadget menu, choose Configure, and check the JQL (the default is "issuetype = Bug") or choose more months.',
+    "notice.bugs.typeHint": 'If your site calls bugs something else, for example Defect or Fault, use that name in the JQL, such as "issuetype = Defect".',
+    "notice.bugs.whoOne": "The one bug that matched was not",
+    "notice.bugs.whoNone": "None of the {n} bugs that matched was",
+    "notice.bugs.noneResolved": "{who} resolved in the last {months}, so time to fix and reopen rate have nothing to measure yet.",
+    "notice.estimate.noTime": "{issues} matched, but this site does not seem to track time: none has an original estimate or logged time. What it can show is story points against cycle time, below.",
+    "notice.estimate.noneMatched": "No issue matched the filter and was resolved in the last {days} days. Open the gadget menu, choose Configure, and check the JQL or choose a longer period.",
+    "notice.estimate.noEstimate": "{issues} matched, but none has both an original estimate and logged time ({estimate} with an estimate, {spent} with logged time). Set Original estimate and log work on issues to see how accurate the estimates are.",
+    "notice.sprint.empty": "This sprint has no issues in it, so there is nothing to compare. Add issues to the sprint, or pick another sprint above.",
+    "notice.plain.grew": "Work equal to {pct}% of the commitment was added after the sprint started",
+    "notice.plain.lessThanOne": "less than 1",
+    "notice.plain.noGrowth": "No work was added after the sprint started",
+    "notice.plain.moved": "({added} added, {removed} removed)",
+    "notice.plain.delivered": "; {pct}% of the original commitment was delivered",
+    "notice.estimate.plainTasksOne": "1 task",
+    "notice.estimate.plainTasks": "{n} tasks",
+    "notice.estimate.plain": "{within}% of the {tasks} with an estimate and logged time ended within 25% of their estimate; the typical task took x{ratio} of its estimate.",
+    "licensing.noActiveLicense": "This app has no active license on this site. A site admin can start or renew the subscription in Atlassian Administration (admin.atlassian.com).",
+    "jira.cutSlow": "Jira answered slowly, so the report covers only part of the {what}. Try again, or narrow the filter.",
+    "jira.cutMore": "More than {limit} {what} matched; the report covers the first {limit}. Narrow the filter for exact numbers.",
+    "jira.tooLong": "Jira took too long to answer. Narrow the filter or the period.",
+    "jira.answered429": "Jira answered 429 ({reason})",
+    "jira.rateLimited": "rate limited",
+    "jira.answered": "Jira answered {status}",
+    "jira.removedScanFailed": "Removed issues could not be searched ({why}). Committed, removed, churn and delivered figures are understated; treat them as partial.",
+    "coverage.spanOne": "on {from}",
+    "coverage.spanRange": "{from} to {to}",
+    "coverage.window": "issues resolved in the last {days} days",
+    "coverage.windowCutOne": "only {issues} was read, resolved {span}; more were resolved in the last {days} days",
+    "coverage.windowCutMany": "only {issues} were read, resolved {span}; more were resolved in the last {days} days",
+    "coverage.what": "Reopen rate and time to fix",
+    "coverage.whatEscape": "Reopen rate, time to fix and escape rate",
+    "coverage.head": "{what} use the {bugs} read, created {span}, not every bug of the last {months}.",
+    "coverage.agesAll": "Open-bug ages use all {open}.",
+    "coverage.agesOldest": "Open-bug ages use the oldest {open}; more are open.",
+    "coverage.agesNewest": "Open-bug ages could not be read on their own and cover only the newest bugs.",
+    "chart.line": "Line chart",
+    "chart.bar": "Bar chart",
+    "chart.range": "Range chart",
+    "chart.scatter": "Estimate against time spent",
+    "chart.noData": "no data",
+    "chart.lineSeries": "{name}: {points}",
+    "chart.barDetail": "{label} {value}{unit}",
+    "chart.rangeTitle": "{label}: {p25}-{p75}{unit}, median {median}{unit}, n={n}",
+    "chart.rangeRow": "{label}: median {median}{unit}, {p25} to {p75}{unit}, {n} issues",
+    "chart.scatterDetail": "{n} issues, {over} took longer than estimated and {rest} took the same or less",
+    "chart.estimateAxis": "estimate (h)",
+    "jira.invalidSprint": "Invalid sprint id",
+    "jira.whatSprintIssues": "sprint issues",
+    "jira.whatRecentChanges": "recently changed board issues",
+    "jira.removalsMaybeMissing": "Some removals may be missing.",
+    "jira.whyNoFilter": "the board has no filter"
+  };
+
+  // ../../shared/strings.js
+  var KEYS = Object.keys(strings_en_default);
+  function t(key, params2 = {}) {
+    const text = strings_en_default[key];
+    if (text === void 0) throw new Error(`No string for key "${key}".`);
+    return text.replace(/\{([a-z0-9]+)\}/gi, (whole, name) => name in params2 ? String(params2[name]) : whole);
+  }
+
   // ../../shared/jira.js
   var JiraError = class extends Error {
     /** `extra` carries what a 429 tells us: `reason` (RateLimit-Reason) and `retryAfter` (seconds). */
@@ -491,7 +591,7 @@
     const minutes = Math.ceil((nowMs - ms) / 6e4) + 5;
     return minutes <= 2880 ? `-${Math.max(minutes, 5)}m` : `-${Math.ceil(minutes / 1440) + 1}d`;
   };
-  var cutMessage = (kind, limit, what) => kind === "time" ? `Jira answered slowly, so the report covers only part of the ${what}. Try again, or narrow the filter.` : `More than ${limit} ${what} matched; the report covers the first ${limit}. Narrow the filter for exact numbers.`;
+  var cutMessage = (kind, limit, what) => kind === "time" ? t("jira.cutSlow", { what }) : t("jira.cutMore", { limit, what });
   var touchesSprint = (issue, sid) => issue.changelog.some((h) => h.items.some((i) => isSprintItem(i) && (parseIdList(i.from).includes(sid) || parseIdList(i.to).includes(sid))));
   var headerValue = (res, name) => res.headers && typeof res.headers.get === "function" ? res.headers.get(name) : null;
   function makeJira({ requestJira, route: route2, now = () => Date.now(), sleep = (ms) => new Promise((r) => setTimeout(r, ms)), budgetMs = 18e3 }) {
@@ -500,7 +600,7 @@
     let points = 0;
     async function get(r) {
       for (let attempt = 0; ; attempt++) {
-        if (timeLeft() <= 0) throw new JiraError(504, "Jira took too long to answer. Narrow the filter or the period.");
+        if (timeLeft() <= 0) throw new JiraError(504, t("jira.tooLong"));
         const res = await requestJira(r);
         if (res.status === 429) {
           const reason = headerValue(res, "ratelimit-reason") || "";
@@ -510,7 +610,7 @@
             await sleep(wait);
             continue;
           }
-          throw new JiraError(429, `Jira answered 429 (${reason || "rate limited"})`, { reason, retryAfter });
+          throw new JiraError(429, t("jira.answered429", { reason: reason || t("jira.rateLimited") }), { reason, retryAfter });
         }
         if (!res.ok) {
           let detail = "";
@@ -519,7 +619,7 @@
             detail = [...body2.errorMessages || [], ...Object.values(body2.errors || {})].join("; ");
           } catch {
           }
-          throw new JiraError(res.status, detail || `Jira answered ${res.status}`);
+          throw new JiraError(res.status, detail || t("jira.answered", { status: res.status }));
         }
         const body = await res.json();
         points += 1 + objectCount(body);
@@ -641,13 +741,13 @@
     }
     async function loadSprintIssues({ boardId, sprint, maxScan = 500 }) {
       const sid = String(sprint.id);
-      if (!/^\d+$/.test(sid)) throw new JiraError(400, "Invalid sprint id");
+      if (!/^\d+$/.test(sid)) throw new JiraError(400, t("jira.invalidSprint"));
       const warnings2 = [];
       let config2 = { filterId: null, estimationField: null };
       let scanFailed = false;
       const failScan = (why) => {
         scanFailed = true;
-        warnings2.push(`Removed issues could not be searched (${why}). Committed, removed, churn and delivered figures are understated; treat them as partial.`);
+        warnings2.push(t("jira.removedScanFailed", { why }));
       };
       try {
         config2 = await boardConfig(boardId);
@@ -657,7 +757,7 @@
       }
       const pointsIds = config2.estimationField ? [config2.estimationField] : (await fieldMeta()).pointsIds;
       const members = await searchIssues({ jql: `sprint = ${sid} AND ${NO_SUBTASKS}`, maxIssues: 500, reserveMs: 9e3, pointsIds });
-      if (members.truncated) warnings2.push(cutMessage(members.truncated, 500, "sprint issues"));
+      if (members.truncated) warnings2.push(cutMessage(members.truncated, 500, t("jira.whatSprintIssues")));
       const byKey = new Map(members.issues.map((i) => [i.key, i]));
       const currentKeys = new Set(byKey.keys());
       const startMs = Date.parse(sprint.startDate);
@@ -666,14 +766,14 @@
           const filter = await get(route2`/rest/api/3/filter/${config2.filterId}`);
           const filterJql = stripOrderBy(filter.jql);
           const scan = await searchIssues({ jql: `(${filterJql}) AND ${NO_SUBTASKS} AND updated >= "${jqlSince(startMs, now())}" AND (sprint is EMPTY OR sprint != ${sid})`, maxIssues: maxScan, pointsIds });
-          if (scan.truncated) warnings2.push(`${cutMessage(scan.truncated, maxScan, "recently changed board issues")} Some removals may be missing.`);
+          if (scan.truncated) warnings2.push(`${cutMessage(scan.truncated, maxScan, t("jira.whatRecentChanges"))} ${t("jira.removalsMaybeMissing")}`);
           for (const i of scan.issues) if (!byKey.has(i.key) && touchesSprint(i, sid)) byKey.set(i.key, i);
         } catch (e) {
           if (!(e instanceof JiraError)) throw e;
           failScan(e.message);
         }
       } else if (!Number.isNaN(startMs) && !config2.filterId && !scanFailed) {
-        failScan("the board has no filter");
+        failScan(t("jira.whyNoFilter"));
       }
       const issues = await hydrateChangelogs([...byKey.values()]);
       return { issues, currentKeys, pointsIds, warnings: warnings2, scanFailed };
@@ -1167,71 +1267,6 @@
     return { analysedIssues: issues.length, time, points, warnings: warnings2 };
   }
 
-  // ../../shared/strings.en.json
-  var strings_en_default = {
-    "kpi.tone.good": "marked as good",
-    "kpi.tone.bad": "marked as a concern",
-    "table.empty": "Nothing to show.",
-    "loading.jira": "Loading Jira data\u2026",
-    "form.missing": 'Choose a value for "{label}" first.',
-    "form.emptyChoice": "There is nothing to choose from.",
-    "ui.readFailed": "The app could not read Jira data.",
-    "ui.genericError": "Something went wrong.",
-    "ui.nothingMatches": "Nothing matches.",
-    "ui.searchFailed": "Search failed: {message}",
-    "ui.saving": "Saving...",
-    "ui.saveFailed": "Could not save: {message}",
-    "ui.unknownError": "unknown error",
-    "finder.placeholder": "Type to find one",
-    "finder.aria": "Find",
-    "input.notNumber": "{name} is missing or not a number.",
-    "input.empty": "{name} is empty.",
-    "input.tooLong": "{name} is longer than {max} characters.",
-    "input.unbalanced": "{name} has unbalanced parentheses.",
-    "rate.againMinutes": "Try again in about {minutes} minutes.",
-    "rate.againOneMinute": "Try again in about 1 minute.",
-    "rate.againTopOfHour": "Try again after the top of the hour (UTC).",
-    "rate.globalQuota": "This app has used up its hourly allowance of Jira calls, which every site that uses it shares.",
-    "rate.tenantQuota": "This site has used up the app's hourly allowance of Jira calls.",
-    "rate.limiting": "Jira is rate limiting this site right now. Try again in a minute.",
-    "error.refused": "Jira refused access. Check that you can see this board or project in Jira, then open the gadget menu and choose Configure to pick one you can see.",
-    "error.notFound": "Jira could not find what this gadget points to (a board, sprint or filter). It may have been deleted or you may lack permission. Open the gadget menu, choose Configure, and pick it again.",
-    "error.rejected": "Jira rejected the request: {message}",
-    "error.ownJql": "Jira rejected the {what}: {why} Open the gadget menu, choose Configure, and fix the JQL.",
-    "error.server": "Jira is having trouble right now (error {status}). Try again in a minute.",
-    "error.other": "Jira error {status}: {message}",
-    "error.unexpected": "The app hit an unexpected problem. Try again in a minute. If it keeps happening, write to support@cooloffapp.com.",
-    "board.noSprints": "This board has no sprints.",
-    "bugs.agesOldest": "The ages shown cover the oldest {count}, so the median and the age bands lean old.",
-    "bugs.openReadFailed": "Open bugs could not be read on their own ({message}), so the ages shown come from the newest bugs only.",
-    "bugs.escapeLowerBound": "The escape rate is a lower bound.",
-    "notice.bugs.none": 'No bug matched the filter that is still open or was resolved in the last {months}, so there is nothing to measure. Open the gadget menu, choose Configure, and check the JQL (the default is "issuetype = Bug") or choose more months.',
-    "notice.bugs.typeHint": 'If your site calls bugs something else, for example Defect or Fault, use that name in the JQL, such as "issuetype = Defect".',
-    "notice.bugs.whoOne": "The one bug that matched was not",
-    "notice.bugs.whoNone": "None of the {n} bugs that matched was",
-    "notice.bugs.noneResolved": "{who} resolved in the last {months}, so time to fix and reopen rate have nothing to measure yet.",
-    "notice.estimate.noTime": "{issues} matched, but this site does not seem to track time: none has an original estimate or logged time. What it can show is story points against cycle time, below.",
-    "notice.estimate.noneMatched": "No issue matched the filter and was resolved in the last {days} days. Open the gadget menu, choose Configure, and check the JQL or choose a longer period.",
-    "notice.estimate.noEstimate": "{issues} matched, but none has both an original estimate and logged time ({estimate} with an estimate, {spent} with logged time). Set Original estimate and log work on issues to see how accurate the estimates are.",
-    "notice.sprint.empty": "This sprint has no issues in it, so there is nothing to compare. Add issues to the sprint, or pick another sprint above.",
-    "notice.plain.grew": "Work equal to {pct}% of the commitment was added after the sprint started",
-    "notice.plain.lessThanOne": "less than 1",
-    "notice.plain.noGrowth": "No work was added after the sprint started",
-    "notice.plain.moved": "({added} added, {removed} removed)",
-    "notice.plain.delivered": "; {pct}% of the original commitment was delivered",
-    "notice.estimate.plainTasksOne": "1 task",
-    "notice.estimate.plainTasks": "{n} tasks",
-    "notice.estimate.plain": "{within}% of the {tasks} with an estimate and logged time ended within 25% of their estimate; the typical task took x{ratio} of its estimate."
-  };
-
-  // ../../shared/strings.js
-  var KEYS = Object.keys(strings_en_default);
-  function t(key, params2 = {}) {
-    const text = strings_en_default[key];
-    if (text === void 0) throw new Error(`No string for key "${key}".`);
-    return text.replace(/\{([a-z0-9]+)\}/gi, (whole, name) => name in params2 ? String(params2[name]) : whole);
-  }
-
   // ../../shared/handlers.js
   var MAX_JQL = 2e3;
   var MAX_OPEN_BUGS = 1e3;
@@ -1668,92 +1703,6 @@
     }
   };
 
-  // src/shared/charts.js
-  var esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-  var W = 520;
-  var PAD = { l: 38, r: 10, t: 10, b: 24 };
-  function niceMax(v) {
-    if (v <= 0) return 1;
-    const p = 10 ** Math.floor(Math.log10(v));
-    const n = v / p;
-    return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * p;
-  }
-  function yAxis(max, h) {
-    const ticks = [0, 0.5, 1].map((f) => f * max);
-    return ticks.map((t3) => {
-      const y = PAD.t + h - t3 / max * h;
-      return `<line x1="${PAD.l}" x2="${W - PAD.r}" y1="${y}" y2="${y}" class="grid"/><text x="${PAD.l - 5}" y="${y + 3}" class="axis" text-anchor="end">${Math.round(t3 * 10) / 10}</text>`;
-    }).join("");
-  }
-  function lineChart({ labels, series, height = 170, label = "Line chart" }) {
-    const h = height - PAD.t - PAD.b;
-    const max = niceMax(Math.max(1, ...series.flatMap((s) => s.values.filter((v) => v != null))));
-    const w = W - PAD.l - PAD.r;
-    const x = (i) => PAD.l + (labels.length <= 1 ? w / 2 : i / (labels.length - 1) * w);
-    const y = (v) => PAD.t + h - v / max * h;
-    const paths = series.map((s) => {
-      let d = "";
-      let pen = false;
-      s.values.forEach((v, i) => {
-        if (v == null) {
-          pen = false;
-          return;
-        }
-        d += `${pen ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`;
-        pen = true;
-      });
-      const dots = s.values.map((v, i) => v == null ? "" : `<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="2.5" class="dot ${s.cls}"><title>${esc(s.name)} ${esc(labels[i])}: ${v}</title></circle>`).join("");
-      return `<path d="${d}" class="line ${s.cls}"/>${dots}`;
-    }).join("");
-    const every = Math.max(1, Math.ceil(labels.length / 7));
-    const edge = (v) => Math.min(Math.max(v, PAD.l + 12), W - PAD.r - 12);
-    const xt = labels.map((l, i) => i % every === 0 ? `<text x="${edge(x(i)).toFixed(1)}" y="${height - 6}" class="axis" text-anchor="middle">${esc(l)}</text>` : "").join("");
-    const detail = series.map((s) => {
-      const pts = s.values.map((v, i) => v == null ? "" : `${labels[i]} ${v}`).filter(Boolean);
-      return `${s.name}: ${pts.length ? pts.join(", ") : "no data"}`;
-    }).join(". ");
-    return `<svg viewBox="0 0 ${W} ${height}" role="img" aria-label="${esc(`${label}. ${detail}`)}">${yAxis(max, h)}${paths}${xt}</svg>`;
-  }
-  function barChart({ bars, height = 170, label = "Bar chart", unit = "" }) {
-    const h = height - PAD.t - PAD.b;
-    const max = niceMax(Math.max(1, ...bars.map((b) => b.parts.reduce((s, p) => s + p.value, 0))));
-    const w = W - PAD.l - PAD.r;
-    const slot = w / Math.max(bars.length, 1);
-    const bw = Math.min(46, slot * 0.7);
-    const body = bars.map((b, i) => {
-      const cx = PAD.l + slot * i + slot / 2;
-      let acc = 0;
-      const rects = b.parts.filter((p) => p.value > 0).map((p) => {
-        const bh = p.value / max * h;
-        const yy = PAD.t + h - (acc + p.value) / max * h;
-        acc += p.value;
-        return `<rect x="${(cx - bw / 2).toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" class="bar ${p.cls}"><title>${esc(b.label)} ${esc(p.name || "")}: ${p.value}${unit}</title></rect>`;
-      }).join("");
-      const total = b.parts.reduce((s, p) => s + p.value, 0);
-      const val = total > 0 ? `<text x="${cx}" y="${PAD.t + h - total / max * h - 3}" class="axis" text-anchor="middle">${Math.round(total * 10) / 10}</text>` : "";
-      return `${rects}${val}<text x="${cx}" y="${height - 6}" class="axis" text-anchor="middle">${esc(b.label)}</text>`;
-    }).join("");
-    const detail = bars.length ? bars.map((b) => `${b.label} ${Math.round(b.parts.reduce((s, p) => s + p.value, 0) * 10) / 10}${unit}`).join(", ") : "no data";
-    return `<svg viewBox="0 0 ${W} ${height}" role="img" aria-label="${esc(`${label}. ${detail}`)}">${yAxis(max, h)}${body}</svg>`;
-  }
-
-  // src/shared/html.js
-  var Raw = class {
-    constructor(s) {
-      this.s = s;
-    }
-    toString() {
-      return this.s;
-    }
-  };
-  var raw = (s) => new Raw(String(s ?? ""));
-  var render = (v) => v instanceof Raw ? v.s : Array.isArray(v) ? v.map(render).join("") : v == null || v === false ? "" : esc(v);
-  var html = (strings, ...vals) => raw(strings.reduce((acc, s, i) => acc + s + (i < vals.length ? render(vals[i]) : ""), ""));
-  var num = (n, digits = 1) => n == null ? "\u2013" : Number(n).toLocaleString("en-US", { maximumFractionDigits: digits });
-  var pct = (n) => n == null ? "\u2013" : `${num(n)}%`;
-  var days = (n) => n == null ? "\u2013" : `${num(n)} d`;
-  var plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
-
   // src/shared/strings.en.json
   var strings_en_default2 = {
     "kpi.tone.good": "marked as good",
@@ -1808,7 +1757,42 @@
     "notice.plain.delivered": "; {pct}% of the original commitment was delivered",
     "notice.estimate.plainTasksOne": "1 task",
     "notice.estimate.plainTasks": "{n} tasks",
-    "notice.estimate.plain": "{within}% of the {tasks} with an estimate and logged time ended within 25% of their estimate; the typical task took x{ratio} of its estimate."
+    "notice.estimate.plain": "{within}% of the {tasks} with an estimate and logged time ended within 25% of their estimate; the typical task took x{ratio} of its estimate.",
+    "licensing.noActiveLicense": "This app has no active license on this site. A site admin can start or renew the subscription in Atlassian Administration (admin.atlassian.com).",
+    "jira.cutSlow": "Jira answered slowly, so the report covers only part of the {what}. Try again, or narrow the filter.",
+    "jira.cutMore": "More than {limit} {what} matched; the report covers the first {limit}. Narrow the filter for exact numbers.",
+    "jira.tooLong": "Jira took too long to answer. Narrow the filter or the period.",
+    "jira.answered429": "Jira answered 429 ({reason})",
+    "jira.rateLimited": "rate limited",
+    "jira.answered": "Jira answered {status}",
+    "jira.removedScanFailed": "Removed issues could not be searched ({why}). Committed, removed, churn and delivered figures are understated; treat them as partial.",
+    "coverage.spanOne": "on {from}",
+    "coverage.spanRange": "{from} to {to}",
+    "coverage.window": "issues resolved in the last {days} days",
+    "coverage.windowCutOne": "only {issues} was read, resolved {span}; more were resolved in the last {days} days",
+    "coverage.windowCutMany": "only {issues} were read, resolved {span}; more were resolved in the last {days} days",
+    "coverage.what": "Reopen rate and time to fix",
+    "coverage.whatEscape": "Reopen rate, time to fix and escape rate",
+    "coverage.head": "{what} use the {bugs} read, created {span}, not every bug of the last {months}.",
+    "coverage.agesAll": "Open-bug ages use all {open}.",
+    "coverage.agesOldest": "Open-bug ages use the oldest {open}; more are open.",
+    "coverage.agesNewest": "Open-bug ages could not be read on their own and cover only the newest bugs.",
+    "chart.line": "Line chart",
+    "chart.bar": "Bar chart",
+    "chart.range": "Range chart",
+    "chart.scatter": "Estimate against time spent",
+    "chart.noData": "no data",
+    "chart.lineSeries": "{name}: {points}",
+    "chart.barDetail": "{label} {value}{unit}",
+    "chart.rangeTitle": "{label}: {p25}-{p75}{unit}, median {median}{unit}, n={n}",
+    "chart.rangeRow": "{label}: median {median}{unit}, {p25} to {p75}{unit}, {n} issues",
+    "chart.scatterDetail": "{n} issues, {over} took longer than estimated and {rest} took the same or less",
+    "chart.estimateAxis": "estimate (h)",
+    "jira.invalidSprint": "Invalid sprint id",
+    "jira.whatSprintIssues": "sprint issues",
+    "jira.whatRecentChanges": "recently changed board issues",
+    "jira.removalsMaybeMissing": "Some removals may be missing.",
+    "jira.whyNoFilter": "the board has no filter"
   };
 
   // src/shared/strings.js
@@ -1818,6 +1802,92 @@
     if (text === void 0) throw new Error(`No string for key "${key}".`);
     return text.replace(/\{([a-z0-9]+)\}/gi, (whole, name) => name in params2 ? String(params2[name]) : whole);
   }
+
+  // src/shared/charts.js
+  var esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  var W = 520;
+  var PAD = { l: 38, r: 10, t: 10, b: 24 };
+  function niceMax(v) {
+    if (v <= 0) return 1;
+    const p = 10 ** Math.floor(Math.log10(v));
+    const n = v / p;
+    return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * p;
+  }
+  function yAxis(max, h) {
+    const ticks = [0, 0.5, 1].map((f) => f * max);
+    return ticks.map((t3) => {
+      const y = PAD.t + h - t3 / max * h;
+      return `<line x1="${PAD.l}" x2="${W - PAD.r}" y1="${y}" y2="${y}" class="grid"/><text x="${PAD.l - 5}" y="${y + 3}" class="axis" text-anchor="end">${Math.round(t3 * 10) / 10}</text>`;
+    }).join("");
+  }
+  function lineChart({ labels, series, height = 170, label = t2("chart.line") }) {
+    const h = height - PAD.t - PAD.b;
+    const max = niceMax(Math.max(1, ...series.flatMap((s) => s.values.filter((v) => v != null))));
+    const w = W - PAD.l - PAD.r;
+    const x = (i) => PAD.l + (labels.length <= 1 ? w / 2 : i / (labels.length - 1) * w);
+    const y = (v) => PAD.t + h - v / max * h;
+    const paths = series.map((s) => {
+      let d = "";
+      let pen = false;
+      s.values.forEach((v, i) => {
+        if (v == null) {
+          pen = false;
+          return;
+        }
+        d += `${pen ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`;
+        pen = true;
+      });
+      const dots = s.values.map((v, i) => v == null ? "" : `<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="2.5" class="dot ${s.cls}"><title>${esc(s.name)} ${esc(labels[i])}: ${v}</title></circle>`).join("");
+      return `<path d="${d}" class="line ${s.cls}"/>${dots}`;
+    }).join("");
+    const every = Math.max(1, Math.ceil(labels.length / 7));
+    const edge = (v) => Math.min(Math.max(v, PAD.l + 12), W - PAD.r - 12);
+    const xt = labels.map((l, i) => i % every === 0 ? `<text x="${edge(x(i)).toFixed(1)}" y="${height - 6}" class="axis" text-anchor="middle">${esc(l)}</text>` : "").join("");
+    const detail = series.map((s) => {
+      const pts = s.values.map((v, i) => v == null ? "" : `${labels[i]} ${v}`).filter(Boolean);
+      return t2("chart.lineSeries", { name: s.name, points: pts.length ? pts.join(", ") : t2("chart.noData") });
+    }).join(". ");
+    return `<svg viewBox="0 0 ${W} ${height}" role="img" aria-label="${esc(`${label}. ${detail}`)}">${yAxis(max, h)}${paths}${xt}</svg>`;
+  }
+  function barChart({ bars, height = 170, label = t2("chart.bar"), unit = "" }) {
+    const h = height - PAD.t - PAD.b;
+    const max = niceMax(Math.max(1, ...bars.map((b) => b.parts.reduce((s, p) => s + p.value, 0))));
+    const w = W - PAD.l - PAD.r;
+    const slot = w / Math.max(bars.length, 1);
+    const bw = Math.min(46, slot * 0.7);
+    const body = bars.map((b, i) => {
+      const cx = PAD.l + slot * i + slot / 2;
+      let acc = 0;
+      const rects = b.parts.filter((p) => p.value > 0).map((p) => {
+        const bh = p.value / max * h;
+        const yy = PAD.t + h - (acc + p.value) / max * h;
+        acc += p.value;
+        return `<rect x="${(cx - bw / 2).toFixed(1)}" y="${yy.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" class="bar ${p.cls}"><title>${esc(b.label)} ${esc(p.name || "")}: ${p.value}${unit}</title></rect>`;
+      }).join("");
+      const total = b.parts.reduce((s, p) => s + p.value, 0);
+      const val = total > 0 ? `<text x="${cx}" y="${PAD.t + h - total / max * h - 3}" class="axis" text-anchor="middle">${Math.round(total * 10) / 10}</text>` : "";
+      return `${rects}${val}<text x="${cx}" y="${height - 6}" class="axis" text-anchor="middle">${esc(b.label)}</text>`;
+    }).join("");
+    const detail = bars.length ? bars.map((b) => t2("chart.barDetail", { label: b.label, value: Math.round(b.parts.reduce((s, p) => s + p.value, 0) * 10) / 10, unit })).join(", ") : t2("chart.noData");
+    return `<svg viewBox="0 0 ${W} ${height}" role="img" aria-label="${esc(`${label}. ${detail}`)}">${yAxis(max, h)}${body}</svg>`;
+  }
+
+  // src/shared/html.js
+  var Raw = class {
+    constructor(s) {
+      this.s = s;
+    }
+    toString() {
+      return this.s;
+    }
+  };
+  var raw = (s) => new Raw(String(s ?? ""));
+  var render = (v) => v instanceof Raw ? v.s : Array.isArray(v) ? v.map(render).join("") : v == null || v === false ? "" : esc(v);
+  var html = (strings, ...vals) => raw(strings.reduce((acc, s, i) => acc + s + (i < vals.length ? render(vals[i]) : ""), ""));
+  var num = (n, digits = 1) => n == null ? "\u2013" : Number(n).toLocaleString("en-US", { maximumFractionDigits: digits });
+  var pct = (n) => n == null ? "\u2013" : `${num(n)}%`;
+  var days = (n) => n == null ? "\u2013" : `${num(n)} d`;
+  var plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
 
   // src/shared/components.js
   var TONE_TEXT = { good: t2("kpi.tone.good"), bad: t2("kpi.tone.bad") };
@@ -2013,18 +2083,18 @@
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso2 || ""));
     return m && MONTH[Number(m[2]) - 1] ? `${Number(m[3])} ${MONTH[Number(m[2]) - 1]} ${m[1]}` : "";
   }
-  var span = (c) => c.from === c.to ? `on ${longDay(c.from)}` : `${longDay(c.from)} to ${longDay(c.to)}`;
+  var span = (c) => c.from === c.to ? t2("coverage.spanOne", { from: longDay(c.from) }) : t2("coverage.spanRange", { from: longDay(c.from), to: longDay(c.to) });
   var isCut = (c) => !!(c && c.partial && c.from && c.to);
   function bugCoverageNote(d) {
     const c = d.coverage;
     if (!isCut(c)) return "";
-    const what = d.escape ? "Reopen rate, time to fix and escape rate" : "Reopen rate and time to fix";
-    const head = `${what} use the ${count(c.issues, "bug")} read, created ${span(c)}, not every bug of the last ${count(d.windowMonths, "month")}.`;
+    const what = d.escape ? t2("coverage.whatEscape") : t2("coverage.what");
+    const head = t2("coverage.head", { what, bugs: count(c.issues, "bug"), span: span(c), months: count(d.windowMonths, "month") });
     const a = d.aging || {};
     const ages = {
-      all: `Open-bug ages use all ${count(a.openCount, "open bug")}.`,
-      oldest: `Open-bug ages use the oldest ${count(a.openCount, "open bug")}; more are open.`,
-      newest: "Open-bug ages could not be read on their own and cover only the newest bugs."
+      all: t2("coverage.agesAll", { open: count(a.openCount, "open bug") }),
+      oldest: t2("coverage.agesOldest", { open: count(a.openCount, "open bug") }),
+      newest: t2("coverage.agesNewest")
     }[a.scope];
     return ages ? `${head} ${ages}` : head;
   }
