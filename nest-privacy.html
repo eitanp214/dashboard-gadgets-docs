@@ -12,10 +12,12 @@
 <p>Nest is a Chrome extension that saves, restores and organizes your browser workspaces (windows, tabs, groups).</p>
 <h2>What Nest stores, and where</h2>
 <ul>
-<li>Workspace data (the URLs, titles, pinned state and group names of your tabs) is stored only in your browser, using <code>chrome.storage.local</code>, and in JSON files that you export yourself. It is never sent anywhere.</li>
+<li>Workspace data (the URLs, titles, pinned state and group names of your tabs) is stored only in your browser, using <code>chrome.storage.local</code>, and in JSON files that you export yourself.</li>
 <li>Nest has no servers, no accounts, no analytics, no ads and no tracking. The extension makes no network requests: it declares no host permissions and contains no remote code.</li>
 <li>Nest does not read page content, does not inject scripts into pages, and does not access your browsing history beyond the tabs that are open when you save a workspace.</li>
 </ul>
+<h2>How Nest uses your data</h2>
+<p>Nest uses tab URLs, titles, pinned state and group names only to provide the save, restore, search, group, suspend and dedupe features that you trigger yourself. The data is never transferred, sold, or used for advertising, creditworthiness, or any unrelated purpose. This follows the Chrome Web Store's Limited Use requirement.</p>
 <h2>What Nest does not do</h2>
 <ul>
 <li>It does not send your data anywhere.</li>
@@ -24,15 +26,12 @@
 </ul>
 <h2>Your control</h2>
 <ul>
-<li>Every saved workspace can be deleted inside the extension.</li>
 <li>You can export all workspaces to a JSON file at any time, and import them elsewhere.</li>
-<li>Removing the extension deletes its stored data with it (browser-managed).</li>
+<li>Removing the extension deletes everything it stored (browser-managed). There is no per-workspace delete button yet: export first if you want to keep a copy.</li>
 </ul>
-<h2>Payments</h2>
-<p>If a paid tier is offered, payments are handled by the Chrome Web Store's payment system, not by Nest; Nest never sees your card details.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the updated text is published on this page with a new date.</p>
 <h2>Contact</h2>
-<p>Questions about privacy: support@cooloffapp.com</p>
+<p>Questions about privacy: support@cooloffapp.com (the developer's support inbox).</p>
 </body>
 </html>
